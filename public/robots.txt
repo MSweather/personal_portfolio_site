@@ -1,0 +1,13 @@
+User-agent: *
+Allow: /
+
+# Allow search engines to index the portfolio
+Sitemap: https://your-portfolio-domain.com/sitemap.xml
+
+# Disallow sensitive paths (if any in future)
+Disallow: /api/
+Disallow: /.env
+Disallow: /admin/
+
+# Crawl delay to prevent aggressive crawling
+Crawl-delay: 1
